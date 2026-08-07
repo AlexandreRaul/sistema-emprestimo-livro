@@ -13,7 +13,7 @@
     "API",
     "NODEJS"
   ],
-  "author": "gustavoandrade",
+  "author": "Alexandre Raul",
   "license": "ISC",
   "dependencies": {
     "fastify": "^5.8.4"
